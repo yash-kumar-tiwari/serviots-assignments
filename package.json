@@ -1,0 +1,18 @@
+{
+  "name": "serviots-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "concurrently \"npm start --prefix server\" \"npm start --prefix client\"",
+    "test": "npm test --prefix server",
+    "seed": "node server/src/seeds/seedAdmin.js",
+    "lint": "npm run lint --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
